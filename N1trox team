@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlexCity Clan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  background: linear-gradient(90deg, #111, #222);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #00ff99;
+}
+
+header h1 {
+  font-size: 40px;
+  color: #00ff99;
+}
+
+header p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #00ff99;
+  color: black;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: scale(1.05);
+}
+
+.section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #00ff99;
+}
+
+.members {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #333;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00ff99;
+}
+
+.rules ul {
+  list-style: none;
+  line-height: 2;
+  color: #ccc;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  margin-top: 40px;
+  color: #888;
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>FLEXCITY CLAN</h1>
+    <p>The strongest RP gaming clan 🔥</p>
+  </header>  <section class="hero">
+    <h2>Welcome To Our Clan</h2>
+    <p>Join the best FlexCity roleplay team and dominate the city.</p>
+    <button class="btn">JOIN CLAN</button>
+  </section>  <section class="section">
+    <h3>Clan Members</h3><div class="members">
+  <div class="card">
+    <h4>n1trox</h4>
+    <p>Leader</p>
+  </div>
+
+  <div class="card">
+    <h4>Shadow</h4>
+    <p>Police RP</p>
+  </div>
+
+  <div class="card">
+    <h4>Ghost</h4>
+    <p>Driver</p>
+  </div>
+</div>
+
+  </section>  <section class="section rules">
+    <h3>Clan Rules</h3><ul>
+  <li>✔ Respect all members</li>
+  <li>✔ No cheating</li>
+  <li>✔ Stay active</li>
+  <li>✔ Enjoy the game</li>
+</ul>
+
+  </section>  <section class="section">
+    <h3>Clan Videos</h3>
+    <p>Upload your TikTok or FlexCity gameplay videos here.</p>
+  </section>  <footer>
+    © 2026 FlexCity Clan | All Rights Reserved
+  </footer></body>
+  <img width="571" height="720" alt="39663" src="https://github.com/user-attachments/assets/a3a5975e-72b1-4a25-b4d5-b8213ad85d35" />
+<img width="470" height="720" alt="39657" src="https://github.com/user-attachments/assets/a2ec3b2a-d40a-44d1-aab9-d2eb389ac5c8" />
+<img width="493" height="720" alt="39660" src="https://github.com/user-attachments/assets/2d832686-55d4-4cd7-8f5e-3dde05cefccd" />
+
+</ht<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlexCity Clan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  background: linear-gradient(90deg, #111, #222);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #00ff99;
+}
+
+header h1 {
+  font-size: 40px;
+  color: #00ff99;
+}
+
+header p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #00ff99;
+  color: black;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: scale(1.05);
+}
+
+.section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #00ff99;
+}
+
+.members {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #333;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00ff99;
+}
+
+.rules ul {
+  list-style: none;
+  line-height: 2;
+  color: #ccc;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  margin-top: 40px;
+  color: #888;
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>FLEXCITY CLAN</h1>
+    <p>The strongest RP gaming clan 🔥</p>
+  </header>  <section class="hero">
+    <h2>Welcome To Our Clan</h2>
+    <p>Join the best FlexCity roleplay team and dominate the city.</p>
+    <button class="btn">JOIN CLAN</button>
+  </section>  <section class="section">
+    <h3>Clan Members</h3><div class="members">
+  <div class="card">
+    <h4>n1trox</h4>
+    <p>Leader</p>
+  </div>
+
+  <div class="card">
+    <h4>Shadow</h4>
+    <p>Police RP</p>
+  </div>
+
+  <div class="card">
+    <h4>Ghost</h4>
+    <p>Driver</p>
+  </div>
+</div>
+
+  </section>  <section class="section rules">
+    <h3>Clan Rules</h3><ul>
+  <li>✔ Respect all members</li>
+  <li>✔ No cheating</li>
+  <li>✔ Stay active</li>
+  <li>✔ Enjoy the game</li>
+</ul>
+
+  </section>  <section class="section">
+    <h3>Clan Videos</h3>
+    <p>Upload your TikTok or FlexCity gameplay videos here.</p>
+  </section>  <footer>
+    © 2026 FlexCity Clan | All Rights Reserved
+  </footer></body>
+</html>
